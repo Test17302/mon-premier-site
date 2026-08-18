@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon premier site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<section class="contact">
+    <h2>Contactez-moi</h2>
+
+    <form id="contactForm">
+
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" placeholder="Votre nom" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Votre email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Votre message" required></textarea>
+
+        <button type="submit">Envoyer</button>
+
+    </form>
+</section>
+<body>
+
+    <nav>
+
+    <div class="logo">
+        Mon Site
+    </div>
+
+    <button class="menu-bouton" onclick="ouvrirMenu()">☰</button>
+
+    <div class="menu" id="menu">
+        <a href="#">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+</nav>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>Bienvenue sur mon site</h1>
+
+        <p>
+            Je crée des sites web modernes, simples et adaptés
+            aux téléphones et ordinateurs.
+        </p>
+
+        <a href="#services" class="bouton">Découvrir mes services</a>
+    </div>
+
+</section>
+
+    <img src="photo.png" alt="Photo">
+
+    <section class="services" id="services"></section>
+    <h2>Mes services</h2>
+
+    <div class="cartes">
+
+        <div class="carte">
+            <h3>Création de sites web</h3>
+            <p>
+                Je crée des sites web modernes et adaptés aux téléphones.
+            </p>
+        </div>
+
+        <div class="carte">
+            <h3>Design web</h3>
+            <p>
+                Je crée des interfaces simples, modernes et agréables à utiliser.
+            </p>
+        </div>
+
+        <div class="carte">
+            <h3>Maintenance</h3>
+            <p>
+                Je peux mettre à jour et améliorer les sites web.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+    <button onclick="direBonjour()">Cliquez ici</button>
+
+    <script src="script.js"></script>
+
+    <footer>
+
+    <div class="footer-contenu">
+
+        <div>
+            <h3>Mon site</h3>
+            <p>
+                Création de sites web modernes et professionnels.
+            </p>
+        </div>
+
+        <div>
+            <h3>Navigation</h3>
+            <a href="#">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <p>Email : contact@monsite.com</p>
+            <p>Téléphone : +229 XX XX XX XX</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>© 2026 Mon site — Tous droits réservés.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
